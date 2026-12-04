@@ -14,10 +14,10 @@
 
 | 仓库 | 说明 | 状态 |
 | --- | --- | --- |
-| [mxpyrd_windows](https://github.com/mxpyrd/mxpyrd_windows) | Windows 控制端 + 被控端，单文件，支持 Windows 7 起 | 公开 |
+| [mxpyrd_windows](https://github.com/mxpyrd/mxpyrd_windows) | Windows 控制端 + 被控端，单文件，支持 Windows 7 起 | 可用 |
 | [mxpyrd_macos](https://github.com/mxpyrd/mxpyrd_macos) | macOS 控制端（控制 Windows 和安卓），Apple 芯片与 Intel 通用 | 测试中 |
-| mxpyrd_android | 安卓控制端 + 被控端 | 暂未公开 |
-| mxpyrd_server | ID 服务器 + 中继节点 + 网页主控，可自建 | 暂未公开 |
+| [mxpyrd_android](https://github.com/mxpyrd/mxpyrd_android) | 安卓控制端 + 被控端 | 可用 |
+| [mxpyrd_server](https://github.com/mxpyrd/mxpyrd_server) | ID 服务器 + 中继节点 + 网页主控，可自建 | 可用 |
 
 全部采用 GPL-3.0 许可证。
 
