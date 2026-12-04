@@ -32,8 +32,23 @@
 
 ## 截图
 
+新界面主窗口：本机 ID、一次性密码、最近连接一屏看完。
+
 <p align="center">
-  <img src="./assets/screenshots.jpg" alt="主窗口、远程画面、文件传输、手机端、设置" width="100%">
+  <img src="./assets/new_main.jpg" alt="新界面主窗口" width="88%">
+</p>
+
+<table>
+  <tr>
+    <td width="62%" align="center"><img src="./assets/new_settings.jpg" alt="新界面设置"><br><sub>设置：被控权限一目了然</sub></td>
+    <td width="38%" align="center"><img src="./assets/web_viewer.jpg" alt="网页主控" width="260"><br><sub>网页主控：浏览器里直接连</sub></td>
+  </tr>
+</table>
+
+经典界面、远程画面、文件传输、手机端：
+
+<p align="center">
+  <img src="./assets/screenshots.jpg" alt="经典界面、远程画面、文件传输、手机端、设置" width="100%">
 </p>
 
 ## 怎么连上的
